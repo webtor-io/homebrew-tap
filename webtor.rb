@@ -5,21 +5,21 @@
 class Webtor < Formula
   desc "CLI for the webtor.io torrent-streaming API"
   homepage "https://webtor.io"
-  version "1.12.1"
+  version "1.13.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/webtor-io/webtor-cli/releases/download/v1.12.1/webtor_1.12.1_darwin_amd64.tar.gz"
-      sha256 "fb9a6d8131cc43d7ce130cbc1d5d386803f5bb23009c8c83f13d2209640cfe6b"
+      url "https://github.com/webtor-io/webtor-cli/releases/download/v1.13.0/webtor_1.13.0_darwin_amd64.tar.gz"
+      sha256 "7afc1dcc358efa676201e15a6eacaa6458d832c4bde955d42af716b44aff5eef"
 
       define_method(:install) do
         bin.install "webtor"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/webtor-io/webtor-cli/releases/download/v1.12.1/webtor_1.12.1_darwin_arm64.tar.gz"
-      sha256 "4e0aac45f733da43e6f99637af69df5a8181d3c2b77a9fa49e705c00a77f95b8"
+      url "https://github.com/webtor-io/webtor-cli/releases/download/v1.13.0/webtor_1.13.0_darwin_arm64.tar.gz"
+      sha256 "bd83c2004afb01591c3e2e88d2b9596562c3786f58a8e4d6cfc5ed0a6d4c047c"
 
       define_method(:install) do
         bin.install "webtor"
@@ -29,15 +29,15 @@ class Webtor < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webtor-io/webtor-cli/releases/download/v1.12.1/webtor_1.12.1_linux_amd64.tar.gz"
-      sha256 "3e135fab3c5c5f59a40ca8132827dab3abc96ed1c7dca251e24f6f407b943dc6"
+      url "https://github.com/webtor-io/webtor-cli/releases/download/v1.13.0/webtor_1.13.0_linux_amd64.tar.gz"
+      sha256 "30feb6fd42cf7ea9705279b03d5a6e881e12da9ed276f58ffaf3ffbebc396fc8"
       define_method(:install) do
         bin.install "webtor"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webtor-io/webtor-cli/releases/download/v1.12.1/webtor_1.12.1_linux_arm64.tar.gz"
-      sha256 "2b08ab6721af41b60d3d4e71e86de80692804d399254ca33e041a8b97de089fa"
+      url "https://github.com/webtor-io/webtor-cli/releases/download/v1.13.0/webtor_1.13.0_linux_arm64.tar.gz"
+      sha256 "e5bc64f253b7c8d79a0dae8c56b2940d83c7bcfc0be78d4e63e1fc3f820ef6a1"
       define_method(:install) do
         bin.install "webtor"
       end
